@@ -1,0 +1,10 @@
+[package]
+name = "xtask"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+protoc-bin-vendored = "3.3.0"
+prost-build = "0.14.6"

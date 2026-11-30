@@ -1,0 +1,16 @@
+[package]
+name = "foxscream"
+version = "0.1.0"
+description = "Foxscream protocol implementation in Rust."
+authors = ["Fox's Purr", "Kitsu/VM <contact@kitsuvm.com>", "SpaceFox"]
+edition = "2024"
+repository = "https://github.com/foxpurr/foxscream"
+license = "MIT"
+keywords = ["protocol", "web", "call"]
+
+[workspace]
+members = [".", "xtask"]
+default-members = ["."]
+
+[dependencies]
+prost = "0.14.6"
